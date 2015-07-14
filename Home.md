@@ -5,7 +5,7 @@ See the [project documentation](http://seaglass.googlecode.com/svn/doc/index.htm
 
 The test project is in http://seaglass.googlecode.com/svn/seaglass-demo and available for checkout.
 
-We started with some [preliminary artwork](Design-Documents.md) and then ended up with some changes as we saw how everything worked together and got feedback from users.
+We started with some [preliminary artwork](Design-Documents) and then ended up with some changes as we saw how everything worked together and got feedback from users.
 
 Here is the current look, taken from [seaglass-demo.jar](http://www.kathrynhuxtable.org/public/seaglass-demo.jar):
 
